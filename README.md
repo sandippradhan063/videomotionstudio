@@ -11,3 +11,26 @@ Other formats and languages, added to the same plan instead of copying it.
 Design rules: it includes timing, hierarchy, safe areas, SFX sync and Devanagari typography rules, plus a final checklist Claude runs before delivering.
   </li>
 </ul>
+
+<h4>Start a video. Describe what you want in a new chat. For example:</h4>
+
+Make a 30-second motion video for my computer institute. Script: "Learn computers, change your future. 50% off every course. Join today." Nepali and English, 9:16.
+
+Claude will turn the script into a scene table (timing, text, animation, sound effects) and ask you to confirm the wording. Then it builds the HTML player. Press Play to watch it. Use the dropdowns to switch language and aspect ratio, and tick Captions to see the voiceover text.
+
+Ask for related versions. After the first video, say things like:
+
+"Make the same video in 16:9"
+"Add Nepali" (or English)
+"Give me 6 follow-up video ideas, then build #2 and #4"
+"Cut it down to 15 seconds"
+
+Edit. Ask in plain words, such as "make the 50% bigger", "slow scene 2", or "change the headline to...". Claude changes the plan and rebuilds the player.
+
+Get a video file. The player doesn't export an MP4. The simplest route is to screen-record the player while it plays. If you want proper MP4 rendering, ask for the Remotion version and run it on your own computer.
+
+Tips for better results.
+
+Give a script, the platform (Reels, TikTok, YouTube), your brand colors, and your phone number or call to action.
+If you have a style you like, such as dark neon, say so. Otherwise Claude picks one and tells you which.
+If the skill doesn't seem to trigger, mention "motion video" or "script to video" in your message.
