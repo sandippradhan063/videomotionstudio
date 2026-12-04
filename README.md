@@ -1,5 +1,6 @@
 # videomotionstudio
 <p><i></i>Your skill, video-motion-studio, is built and packaged as video-motion-studio.skill. Click Save skill on the file card to install it.</i></p>
+![image alt]
 
 <h3>What it does. </h3>
 <ul>
@@ -29,8 +30,9 @@ Claude will turn the script into a scene table (timing, text, animation, sound e
 
 <b>Get a video file.</b> The player doesn't export an MP4. The simplest route is to screen-record the player while it plays. If you want proper MP4 rendering, ask for the Remotion version and run it on your own computer.
 
-Tips for better results.
-
-Give a script, the platform (Reels, TikTok, YouTube), your brand colors, and your phone number or call to action.
-If you have a style you like, such as dark neon, say so. Otherwise Claude picks one and tells you which.
-If the skill doesn't seem to trigger, mention "motion video" or "script to video" in your message.
+<h3>Tips for better results.</h3>
+<ul>
+<li>Give a script, the platform (Reels, TikTok, YouTube), your brand colors, and your phone number or call to action.</li>
+<li>If you have a style you like, such as dark neon, say so. Otherwise Claude picks one and tells you which.</li>
+<li>If the skill doesn't seem to trigger, mention "motion video" or "script to video" in your message.</li>
+</ul>
