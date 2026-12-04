@@ -18,16 +18,16 @@ Design rules: it includes timing, hierarchy, safe areas, SFX sync and Devanagari
 
 Claude will turn the script into a scene table (timing, text, animation, sound effects) and ask you to confirm the wording. Then it builds the HTML player. Press Play to watch it. Use the dropdowns to switch language and aspect ratio, and tick Captions to see the voiceover text.
 
-Ask for related versions. After the first video, say things like:
+<b>Ask for related versions. </b> After the first video, say things like:
+<ul>
+<li>"Make the same video in 16:9"</li>
+<li>"Add Nepali" (or English)</li>
+<li>"Give me 6 follow-up video ideas, then build #2 and #4"</li>
+<li>"Cut it down to 15 seconds"</li>
+</ul>
+<b>Edit.</b> Ask in plain words, such as "make the 50% bigger", "slow scene 2", or "change the headline to...". Claude changes the plan and rebuilds the player.
 
-"Make the same video in 16:9"
-"Add Nepali" (or English)
-"Give me 6 follow-up video ideas, then build #2 and #4"
-"Cut it down to 15 seconds"
-
-Edit. Ask in plain words, such as "make the 50% bigger", "slow scene 2", or "change the headline to...". Claude changes the plan and rebuilds the player.
-
-Get a video file. The player doesn't export an MP4. The simplest route is to screen-record the player while it plays. If you want proper MP4 rendering, ask for the Remotion version and run it on your own computer.
+<b>Get a video file.</b> The player doesn't export an MP4. The simplest route is to screen-record the player while it plays. If you want proper MP4 rendering, ask for the Remotion version and run it on your own computer.
 
 Tips for better results.
 
