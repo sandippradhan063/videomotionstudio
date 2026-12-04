@@ -14,7 +14,7 @@ Design rules: it includes timing, hierarchy, safe areas, SFX sync and Devanagari
 
 <h4>Start a video. Describe what you want in a new chat. For example:</h4>
 
-Make a 30-second motion video for my computer institute. Script: "Learn computers, change your future. 50% off every course. Join today." Nepali and English, 9:16.
+<i>(Make a 30-second motion video for my computer institute. Script: "Learn computers, change your future. 50% off every course. Join today." Nepali and English, 9:16.)</i>
 
 Claude will turn the script into a scene table (timing, text, animation, sound effects) and ask you to confirm the wording. Then it builds the HTML player. Press Play to watch it. Use the dropdowns to switch language and aspect ratio, and tick Captions to see the voiceover text.
 
