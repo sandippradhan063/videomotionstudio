@@ -1,6 +1,6 @@
 # videomotionstudio
 <p><i></i>Your skill, video-motion-studio, is built and packaged as video-motion-studio.skill. Click Save skill on the file card to install it.</i></p>
-![image alt]
+![image alt] (https://github.com/sandippradhan063/videomotionstudio/blob/a98d35f0b8b74c142d3f10b30d2a0182780094d5/poster_video_motion_studio_500x500.png)
 
 <h3>What it does. </h3>
 <ul>
